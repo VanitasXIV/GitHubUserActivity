@@ -1,0 +1,1 @@
+const username = process.argv[2];

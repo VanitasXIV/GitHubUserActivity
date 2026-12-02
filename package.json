@@ -2,12 +2,15 @@
   "name": "GitHubUserActivity",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "dist/CLI.js",
+  "bin": {
+    "github-activity": "dist/CLI.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "tsx watch src/index.ts",
+    "dev": "tsx CLI.ts",
     "build": "tsc",
-    "start": "node dist/index.js"
+    "start": "node dist/CLI.js"
   },
   "keywords": [],
   "author": "",
